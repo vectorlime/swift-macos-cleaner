@@ -1,0 +1,187 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		C1EA00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = C1EA00000000000000000002;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, ru, Base);
+			mainGroup = C1EA00000000000000000003;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (C1EA00000000000000000004);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C1EA00000000000000000005;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (C1EA00000000000000000006);
+		};
+		C1EA00000000000000000003 = {
+			isa = PBXGroup;
+			children = (C1EA00000000000000000007, C1EA00000000000000000005);
+			sourceTree = "<group>";
+		};
+		C1EA00000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (C1EA00000000000000000008);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C1EA00000000000000000007 /* MacCleaner */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacCleaner;
+			sourceTree = "<group>";
+		};
+		C1EA00000000000000000008 /* MacCleaner.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = MacCleaner.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		C1EA00000000000000000004 /* CleanerCore */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CleanerCore;
+		};
+		C1EA00000000000000000009 /* CleanerCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CleanerCore;
+		};
+		C1EA0000000000000000000A /* CleanerCore in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = C1EA00000000000000000009;
+		};
+		C1EA00000000000000000006 /* MacCleaner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1EA0000000000000000000B;
+			buildPhases = (C1EA0000000000000000000C, C1EA0000000000000000000D, C1EA0000000000000000000E);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (C1EA00000000000000000007);
+			name = MacCleaner;
+			packageProductDependencies = (C1EA00000000000000000009);
+			productName = MacCleaner;
+			productReference = C1EA00000000000000000008;
+			productType = "com.apple.product-type.application";
+		};
+		C1EA0000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1EA0000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (C1EA0000000000000000000A);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1EA0000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1EA00000000000000000002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (C1EA0000000000000000000F, C1EA00000000000000000010);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1EA0000000000000000000B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (C1EA00000000000000000011, C1EA00000000000000000012);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1EA0000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C1EA00000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C1EA00000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mac Cleaner";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "To search the project folders you chose.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "To search the project folders you chose.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "To find old installers.";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dolphjones.MacCleaner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C1EA00000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mac Cleaner";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "To search the project folders you chose.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "To search the project folders you chose.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "To find old installers.";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dolphjones.MacCleaner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+	};
+	rootObject = C1EA00000000000000000001 /* Project object */;
+}
