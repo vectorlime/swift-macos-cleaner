@@ -7,6 +7,8 @@ if pgrep -xq MacCleaner; then
   echo "Quit Mac Cleaner first." >&2
   exit 1
 fi
+# Spotlight would show a build left here as a second copy of the application.
+trap 'rm -rf build' EXIT
 xcodebuild -project MacCleaner.xcodeproj -scheme MacCleaner -configuration Release \
   -derivedDataPath build -destination "generic/platform=macOS" -quiet build
 rm -rf /Applications/MacCleaner.app
